@@ -1,22 +1,32 @@
-# fast-family使用文档
+### fast-family-mvc
 
-## fast-family-mvc
-*  Controller
-   继承GenericController<User,Long>
-*  Service
-   继承GenericService<User,Long>
-   继承GenericServiceImpl<User,Long>
-*  Mapper
-   继承GenericMapper<User,Long>
-*  Entity
-   继承GenericEntity<Long>
-*  Dto
-   继承AbstractPersistableBusinessObjectAdapter<User>
-## fast-family-security
-* 验证码
-* 图片验证码
-* jwt创建验证
-## fast-family-swagger
-* swagger配置
-## fast-family-tomcat
-* tomcat配置
+**说明:**
+
+​	此模块是对传统springmvc的增强，内部涵盖功能有：
+
+1. ​	传统controller,service,mapper,entity,dto等基类
+
+2. ​        分布式主键ID生成器
+
+3. ​        swagger2增强（基于简单yml配置即可）
+
+4. ​        tomcat优雅停机
+
+5. ​        全局异常处理器
+
+6. ​        请求响应日志打印
+
+   ​                     
+
+**使用示例：**
+
+- controller等基类示例
+- swagger2示例
+- 请求响应日志示例
+
+
+
+
+
+
+
