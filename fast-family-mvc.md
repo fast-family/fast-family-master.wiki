@@ -186,14 +186,14 @@
 
 ​	继承controller基类效果图
 
-![](C:\Users\hp\Desktop\QQ图片20181006152936.png)
+![](https://github.com/fast-family/fast-family-master/blob/master/doc/img/mvc.png)
 
 ​	swagger效果图
 
-
+![](https://github.com/fast-family/fast-family-master/blob/master/doc/img/swagger.png)
 
 ​	请求响应日志效果图
 
 
-
+![](https://github.com/fast-family/fast-family-master/blob/master/doc/img/accessLog.png)
 
